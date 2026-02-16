@@ -233,7 +233,7 @@ export function DropoffConfirmationModal({
 
                     {step === "RESCAN" && (
                         <div className="flex flex-col items-center gap-4">
-                            <div className="w-full aspect-[3/4] bg-black rounded-2xl overflow-hidden relative shadow-inner">
+                            <div className="w-full aspect-3/4 bg-black rounded-2xl overflow-hidden relative shadow-inner">
                                 {permissionDenied ? (
                                     <div className="absolute inset-0 flex flex-col items-center justify-center bg-zinc-900 text-white p-6 text-center z-10">
                                         <div className="w-16 h-16 bg-red-500/20 rounded-full flex items-center justify-center mb-4">
@@ -297,8 +297,8 @@ export function DropoffConfirmationModal({
                     )}
                 </div>
 
-                {/* Footer */}
-                <div className="p-6 border-t border-border bg-secondary/20">
+                {/* Footer - Sticky */}
+                <div className="sticky bottom-0 p-6 border-t border-border bg-secondary/20 z-10">
                     {error && (
                         <div className="mb-3 p-3 rounded-lg bg-red-500/10 border border-red-500/20 text-red-600 text-sm">
                             {error}
